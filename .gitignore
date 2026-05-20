@@ -6,3 +6,4 @@ data/lbph_model.yml
 data/attendance.db
 data/users.json
 .env
+venv/ 
