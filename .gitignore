@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# Local data: captured faces, trained model, local DB/JSON
+data/faces/
+data/lbph_model.yml
+data/attendance.db
+data/users.json
+.env

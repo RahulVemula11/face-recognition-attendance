@@ -1,0 +1,9 @@
+# Face recognition needs the CONTRIB build (for cv2.face / LBPH).
+# Do NOT also install plain opencv-python — they conflict.
+opencv-contrib-python>=4.8
+numpy>=1.24
+
+# Optional — only needed if you want the "real" databases instead of the
+# automatic SQLite + JSON fallback:
+mysql-connector-python>=8.0   # for the MySQL attendance log
+pymongo>=4.0                   # for the MongoDB user profiles
